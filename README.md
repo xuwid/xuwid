@@ -1,5 +1,9 @@
 <div align="center">
 
+# Hamza Naveed
+
+Co-Founder & CTO at DevDaa AI · Islamabad, Pakistan
+
 ```
 ██╗  ██╗ █████╗ ███╗   ███╗███████╗ █████╗     ███╗   ██╗ █████╗ ██╗   ██╗███████╗███████╗██████╗
 ██║  ██║██╔══██╗████╗ ████║╚══███╔╝██╔══██╗    ████╗  ██║██╔══██╗██║   ██║██╔════╝██╔════╝██╔══██╗
@@ -13,9 +17,9 @@
 
 <br/>
 
-[![LinkedIn](https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white)](https://linkedin.com/in/your-profile)
-[![Portfolio](https://img.shields.io/badge/Portfolio-FF6B35?style=for-the-badge&logo=firefox&logoColor=white)](https://your-portfolio.com)
-[![Play Store](https://img.shields.io/badge/Play_Store-3DDC84?style=for-the-badge&logo=google-play&logoColor=white)](https://play.google.com)
+[![LinkedIn](https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/hamzanaveedai/)
+[![Portfolio](https://img.shields.io/badge/Portfolio-FF6B35?style=for-the-badge&logo=firefox&logoColor=white)](https://devdaa.com/hamza)
+[![DevDaa Games](https://img.shields.io/badge/DevDaa_Games-3DDC84?style=for-the-badge)](https://devdaa.com/games)
 [![Email](https://img.shields.io/badge/hamzasheikh1228@gmail.com-EA4335?style=for-the-badge&logo=gmail&logoColor=white)](mailto:hamzasheikh1228@gmail.com)
 
 </div>
@@ -83,7 +87,7 @@ class HamzaNaveed extends Developer {
 <tr>
 <td width="50%">
 
-### 🧠 [Echo-Persona — AI Digital Twin](https://github.com/hamzanaveed)
+### 🧠 [Echo-Persona — AI Digital Twin](https://github.com/xuwid/Echo-Persona)
 > *Containerized Gen-AI persona platform*
 
 - Multi-provider LLM support: **GPT-4o · Gemini · Llama-3**
@@ -95,7 +99,7 @@ class HamzaNaveed extends Developer {
 </td>
 <td width="50%">
 
-### 🐕 [PupLink — Multi-Dog Behaviour AI](https://github.com/hamzanaveed)
+### 🐕 PupLink — Multi-Dog Behaviour AI
 > *Computer vision at its finest*
 
 - Detects + tracks **multiple dogs simultaneously**
@@ -109,7 +113,7 @@ class HamzaNaveed extends Developer {
 <tr>
 <td width="50%">
 
-### 📞 [Call a Stranger](https://github.com/hamzanaveed)
+### 📞 [Call a Stranger](https://github.com/xuwid/call_a_stranger)
 > *Random P2P video/audio calling*
 
 - **WebRTC** peer-to-peer with STUN/TURN NAT traversal
@@ -120,7 +124,7 @@ class HamzaNaveed extends Developer {
 </td>
 <td width="50%">
 
-### 📊 [BookBi — AI Accounting Assistant](https://play.google.com)
+### 📊 BookBi — AI Accounting Assistant
 > *On the Play Store 🚀*
 
 - AI-powered bookkeeping for **micro-businesses**
@@ -193,12 +197,12 @@ hamza = {
 
 *Open to remote Flutter roles & Gen-AI projects worldwide*
 
-[![LinkedIn](https://img.shields.io/badge/Let's_Connect-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white)](https://linkedin.com/in/your-profile)
+[![LinkedIn](https://img.shields.io/badge/Let's_Connect-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/hamzanaveedai/)
 [![Email](https://img.shields.io/badge/Drop_a_Mail-EA4335?style=for-the-badge&logo=gmail&logoColor=white)](mailto:hamzasheikh1228@gmail.com)
 
 <br/>
 
-![Profile Views](https://komarev.com/ghpvc/?username=hamzanaveed&color=00d4ff&style=for-the-badge&label=PROFILE+VIEWS)
+![Profile Views](https://komarev.com/ghpvc/?username=xuwid&color=00d4ff&style=for-the-badge&label=PROFILE+VIEWS)
 
 <img src="https://capsule-render.vercel.app/api?type=waving&color=gradient&customColorList=12&height=100&section=footer" />
 
